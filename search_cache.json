@@ -1,0 +1,186 @@
+{
+  "CVE-2025-55182": [
+    {
+      "title": "China-nexus cyber threat groups rapidly exploit React2Shell ...",
+      "url": "https://aws.amazon.com/blogs/security/china-nexus-cyber-threat-groups-rapidly-exploit-react2shell-vulnerability-cve-2025-55182/",
+      "snippet": "Who is exploiting CVE-2025-55182? Our analysis of exploitation attempts in AWS MadPot honeypot infrastructure has identified exploitation ..."
+    },
+    {
+      "title": "React2Shell (CVE-2025-55182): Critical React Vulnerability",
+      "url": "https://www.wiz.io/blog/critical-vulnerability-in-react-cve-2025-55182",
+      "snippet": "Wiz is tracking rapidly expanding exploitation of CVE-2025-55182 since the full proof of concept exploit became public. Our sensors have ..."
+    },
+    {
+      "title": "CVE-2025-55182 (React2Shell): Remote code execution ...",
+      "url": "https://securitylabs.datadoghq.com/articles/cve-2025-55182-react2shell-remote-code-execution-react-server-components/",
+      "snippet": "On December 3, a remote code code execution (RCE) vulnerability was identified in React Server Components and tracked as CVE-2025-55182."
+    },
+    {
+      "title": "CVE-2025-55182 Detail - NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-55182",
+      "snippet": "A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including ..."
+    }
+  ],
+  "CVE-2021-26828": [
+    {
+      "title": "CVE-2021-26828 Detail - NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-26828",
+      "snippet": "OpenPLC ScadaBR through 0.9.1 on Linux and through 1.12.4 on Windows allows remote authenticated users to upload and execute arbitrary JSP files."
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2025/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "snippet": "CVE-2021-26828 OpenPLC ScadaBR Unrestricted Upload of File with Dangerous Type Vulnerability. This type of vulnerability is a frequent attack ..."
+    },
+    {
+      "title": "CVE-2021-26828 Security Vulnerability & Exploit Details",
+      "url": "https://cve.akaoma.com/CVE-2021-26828",
+      "snippet": "Below is the Impact Analysis for CVE-2021-26828, showing how Confidentiality, Integrity, and Availability might be affected if the vulnerability ..."
+    },
+    {
+      "title": "OpenPLC ScadaBR File Upload Vulnerability",
+      "url": "https://www.cryptika.com/cisa-warns-of-openplc-scadabr-file-upload-vulnerability-exploited-in-attacks/",
+      "snippet": "The vulnerability allows remote authenticated users to upload and execute arbitrary JSP files through the view_edit.shtm interface, creating a ..."
+    },
+    {
+      "title": "December Starts with Intensified Cyberattacks Across ...",
+      "url": "https://medium.com/@Loginsoft/december-starts-with-intensified-cyberattacks-across-mobile-and-industrial-systems-ac5c1567a480",
+      "snippet": "CVE-2021\u201326828 and CVE-2021\u201326829; two long-standing vulnerabilities in OpenPLC ScadaBR were actively exploited by the pro-Russian TwoNet ..."
+    }
+  ],
+  "CVE-2025-48633": [
+    {
+      "title": "CVE-2025-48633 and CVE-2025-48572: Android ...",
+      "url": "https://socprime.com/blog/cve-2025-48633-and-cve-2025-48572-vulnerabilities/",
+      "snippet": "The two newly uncovered flaws within the Android Framework include high-severity vulnerabilities tracked as CVE-2025-48633 and CVE-2025-48572."
+    },
+    {
+      "title": "Google Patches Critical Zero-Day Vulnerabilities CVE ...",
+      "url": "https://www.rescana.com/post/google-patches-critical-zero-day-vulnerabilities-cve-2025-48633-and-cve-2025-48572-in-android-13-16",
+      "snippet": "The December 2025 security bulletin from Google details two actively exploited zero-day vulnerabilities within the Android Framework. The first, ..."
+    },
+    {
+      "title": "Known Exploited Vulnerabilities Catalog",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "snippet": "CVE-2025-48633. Android Framework Information Disclosure Vulnerability ... exploit this vulnerability to escalate privileges to root on the same VM."
+    },
+    {
+      "title": "Two Android 0-day bugs patched, plus 105 more fixes",
+      "url": "https://www.theregister.com/2025/12/02/android_0_days/",
+      "snippet": "The two vulnerabilities are CVE-2025-48633, an information-disclosure flaw in Android's framework component, and CVE-2025-48572, an ..."
+    },
+    {
+      "title": "December 2025 Android Security Bulletin: Two Zero-Day ...",
+      "url": "https://socradar.io/december-2025-android-security-bulletin/",
+      "snippet": "Like CVE-2025-48633, Google notes signs of limited, targeted exploitation for this issue, which elevates its priority despite the lack of public ..."
+    }
+  ],
+  "CVE-2025-48572": [
+    {
+      "title": "CVE-2025-48633 and CVE-2025-48572: Android ...",
+      "url": "https://socprime.com/blog/cve-2025-48633-and-cve-2025-48572-vulnerabilities/",
+      "snippet": "The two newly uncovered flaws within the Android Framework include high-severity vulnerabilities tracked as CVE-2025-48633 and CVE-2025-48572."
+    },
+    {
+      "title": "Known Exploited Vulnerabilities Catalog",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "snippet": "CVE-2025-48572. Android Framework Privilege Escalation Vulnerability: Android ... exploit this vulnerability to escalate privileges to root on the same VM."
+    },
+    {
+      "title": "Google patches 107 Android flaws, including two being ...",
+      "url": "https://www.malwarebytes.com/blog/news/2025/12/google-patches-107-android-flaws",
+      "snippet": "CVE-2025-48572 (CVSS score 7.4 out of 10): The vulnerability exists due to improper input validation within the Framework component. A local ..."
+    },
+    {
+      "title": "Two Android 0-day bugs patched, plus 105 more fixes",
+      "url": "https://www.theregister.com/2025/12/02/android_0_days/",
+      "snippet": "The two vulnerabilities are CVE-2025-48633, an information-disclosure flaw in Android's framework component, and CVE-2025-48572, an elevation-of ..."
+    },
+    {
+      "title": "December 2025 Android Security Bulletin: Two Zero-Day ...",
+      "url": "https://socradar.io/december-2025-android-security-bulletin/",
+      "snippet": "CVE-2025-48572: Android Framework Elevation of Privilege \u00b7 Correlating vulnerabilities with real-world exploitation, including signals from CISA ..."
+    }
+  ],
+  "CVE-2021-26829": [
+    {
+      "title": "CVE-2021-26829 Detail - NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-26829",
+      "snippet": "CVE-2021-26829 Detail \u00b7 Description \u00b7 Metrics \u00b7 References to Advisories, Solutions, and Tools \u00b7 This CVE is in CISA's Known Exploited Vulnerabilities Catalog."
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2025/11/28/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "snippet": "CVE-2021-26829 OpenPLC ScadaBR Cross-site Scripting Vulnerability. This type of vulnerability is a frequent attack vector for malicious cyber ..."
+    },
+    {
+      "title": "CVE-2021-26829 - CVE Details & Analysis",
+      "url": "https://socradar.io/labs/app/cve-radar/cve-2021-26829",
+      "snippet": "Get detailed information, analysis, and insights for CVE-2021-26829. Explore CVSS scores, affected software, exploits, and related threats ..."
+    },
+    {
+      "title": "CISA Adds Actively Exploited XSS Bug CVE-2021-26829 ...",
+      "url": "https://thehackernews.com/2025/11/cisa-adds-actively-exploited-xss-bug.html",
+      "snippet": "CISA flags active exploitation of CVE-2021-26829 as TwoNet and OAST operations drive widespread scanning."
+    },
+    {
+      "title": "CISA Warns of ScadaBR Vulnerability After Hacktivist ICS ...",
+      "url": "https://www.securityweek.com/cisa-warns-of-scadabr-vulnerability-after-hacktivist-ics-attack/",
+      "snippet": "According to Forescout, TwoNet exploited CVE-2021-26829 to change the HMI login page's description to 'Hacked by Barlati', a message that would ..."
+    }
+  ],
+  "CVE-2022-37055": [
+    {
+      "title": "CVE-2022-37055 Detail - NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-37055",
+      "snippet": "D-Link Go-RT-AC750 GORTAC750_revA_v101b03 and GO-RT-AC750_revB_FWv200b02 are vulnerable to Buffer Overflow via cgibin, hnap_main."
+    },
+    {
+      "title": "Addressing the Buffer Overflow Vulnerability in D-...",
+      "url": "https://community.fortinet.com/t5/Blogs/Addressing-the-Buffer-Overflow-Vulnerability-in-D-Link-Devices/ba-p/373942",
+      "snippet": "Buffer overflow vulnerabilities like CVE-2022-37055 are particularly severe because they enable attackers to overwrite memory beyond its ..."
+    },
+    {
+      "title": "Hackers Actively Exploiting IoT Vulnerabilities to Deploy ...",
+      "url": "https://cybersecuritynews.com/hackers-exploiting-iot-flaws-to-deployshadowv2/",
+      "snippet": "ShadowV2 malware spreads across IoT devices amid AWS outage, forming a global botnet for DDoS attacks across multiple industries."
+    },
+    {
+      "title": "D-Link Multiple Devices Attack | Outbreak Alert",
+      "url": "https://www.fortiguard.com/%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20tw/outbreak-alert/d-link-multiple-devices-attack",
+      "snippet": "CVE-2021-40655 is a D-Link DIR-605 router Information Disclosure vulnerability that allows attackers to obtain a username and password by ..."
+    },
+    {
+      "title": "cvelistv5 - CVE-2022-37055 - Vulnerability-Lookup",
+      "url": "https://cve.circl.lu/vuln/CVE-2022-37055",
+      "snippet": "Vulnerability-Lookup - Fast vulnerability lookup correlation from different sources."
+    }
+  ],
+  "CVE-2025-66644": [
+    {
+      "title": "CVE-2025-66644 Detail - NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66644",
+      "snippet": "This CVE record has recently been published to the CVE List and has been included within the NVD dataset. Description. Array Networks ArrayOS AG ..."
+    },
+    {
+      "title": "CVE-2025-66644 - Exploits & Severity",
+      "url": "https://feedly.com/cve/CVE-2025-66644",
+      "snippet": "Threat Intelligence Report. CVE-2025-66644 is a critical command injection vulnerability found in Array Networks ArrayOS versions prior to ..."
+    },
+    {
+      "title": "Vulnerability Summary for the Week of December 1, 2025",
+      "url": "https://www.cisa.gov/news-events/bulletins/sb25-342",
+      "snippet": "High Vulnerabilities PrimaryVendor -- Product Description Published CVSS Score Source Info."
+    },
+    {
+      "title": "CVE-2025-66644 Security Vulnerability & Exploit Details",
+      "url": "https://cve.akaoma.com/cve-2025-66644",
+      "snippet": "CVE-2025-66644 - Array Networks ArrayOS AG before 9.4.5.9 allows command injection, as exploited in the wild in August through December ..."
+    },
+    {
+      "title": "CVE-2025-6644 Impact, Exploitability, and Mitigation Steps",
+      "url": "https://www.wiz.io/vulnerability-database/cve/cve-2025-6644",
+      "snippet": "Understand the critical aspects of CVE-2025-6644 with a detailed vulnerability assessment, exploitation potential, affected technologies, and remediation ..."
+    }
+  ]
+}
